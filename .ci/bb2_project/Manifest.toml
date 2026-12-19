@@ -353,10 +353,10 @@ version = "1.3.0"
 
 [[deps.ObjectFile]]
 deps = ["Reexport", "StructIO"]
-git-tree-sha1 = "6a9230fa69d0386fcc1823c985515fd18e09ad8c"
+git-tree-sha1 = "98d20457b0be22224b2982e1297de25386ebacd4"
 registries = "General"
 uuid = "d8793406-e978-5875-9003-1fc021f44a92"
-version = "0.6.3"
+version = "0.6.4"
 
 [[deps.OpenSSH_jll]]
 deps = ["Artifacts", "JLLWrappers", "Libdl", "OpenSSL_jll", "Zlib_jll"]
